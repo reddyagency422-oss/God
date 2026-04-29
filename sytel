@@ -1,0 +1,142 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('background.jpg') no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dark overlay */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75);
+  top: 0;
+  left: 0;
+}
+
+/* Main Card */
+.container {
+  position: relative;
+  width: 90%;
+  max-width: 380px;
+  padding: 25px;
+  border-radius: 25px;
+  background: #000;
+  text-align: center;
+  color: #fff;
+  z-index: 1;
+  box-shadow: 0 0 40px rgba(255, 200, 0, 0.6);
+}
+
+/* Top Badge */
+.badge {
+  display: inline-block;
+  background: #ffc400;
+  color: #000;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 20px rgba(255, 200, 0, 0.8);
+}
+
+/* Profile Image */
+.profile {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid #ffc400;
+  margin-bottom: 15px;
+}
+
+/* Heading */
+h1 {
+  color: #ffc400;
+  margin: 10px 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Subtitle */
+p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Stats Row */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* Individual Stat Box */
+.stat {
+  flex: 1;
+  margin: 5px;
+  padding: 15px 10px;
+  border-radius: 15px;
+  background: #111;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+.stat h2 {
+  color: #ffc400;
+  margin: 0;
+  font-size: 20px;
+}
+
+.stat span {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Hover Effect */
+.stat:hover {
+  transform: translateY(-5px);
+  border-color: #ffc400;
+}
+
+/* Button */
+.button {
+  margin-top: 15px;
+}
+
+.button a {
+  display: block;
+  padding: 15px;
+  background: #ffc400;
+  color: #000;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 0 25px rgba(255, 200, 0, 0.9);
+  transition: 0.3s;
+}
+
+.button a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(255, 200, 0, 1);
+}
+
+/* Footer */
+.footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.footer a {
+  color: #4da3ff;
+  text-decoration: none;
+}
